@@ -1,0 +1,1 @@
+"""SmartShop recommendation algorithms package."""

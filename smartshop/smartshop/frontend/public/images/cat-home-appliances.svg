@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e8f1fa"/>
+      <stop offset="55%" stop-color="#f3f6fc"/>
+      <stop offset="100%" stop-color="#e9e6fb"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eef2f9"/>
+      <stop offset="100%" stop-color="#dde6f3"/>
+    </linearGradient>
+    <linearGradient id="bodyLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#d7e0ec"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="32%" stop-color="#f8fafc"/>
+      <stop offset="68%" stop-color="#b8c6d8"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#6d28d9"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12"/>
+      <feOffset dx="0" dy="10"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Studio backdrop -->
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect y="405" width="800" height="195" fill="url(#floor)"/>
+  <line x1="0" y1="405" x2="800" y2="405" stroke="#d5dfed" stroke-width="1"/>
+
+  <!-- Soft ambient glow -->
+  <ellipse cx="400" cy="405" rx="290" ry="30" fill="#94a3b8" opacity="0.22"/>
+
+  <!-- Espresso Coffee Maker (left-center) -->
+  <g filter="url(#shadow)">
+    <!-- Base drip tray -->
+    <rect x="175" y="408" width="215" height="32" rx="10" fill="#1e293b"/>
+    <rect x="186" y="404" width="193" height="10" rx="5" fill="url(#steel)"/>
+    <!-- Back tower -->
+    <rect x="188" y="185" width="188" height="225" rx="20" fill="url(#bodyLight)" stroke="#dce4ef" stroke-width="1.5"/>
+    <!-- Top cap -->
+    <rect x="178" y="158" width="208" height="68" rx="16" fill="url(#bodyLight)" stroke="#dce4ef" stroke-width="1.5"/>
+    <rect x="198" y="168" width="168" height="16" rx="8" fill="url(#steel)" opacity="0.7"/>
+    <!-- Brew dial & accent LED -->
+    <circle cx="282" cy="197" r="17" fill="url(#steel)"/>
+    <circle cx="282" cy="197" r="11" fill="#1e293b"/>
+    <circle cx="282" cy="197" r="4" fill="url(#accent)"/>
+    <!-- Side buttons -->
+    <circle cx="222" cy="197" r="6" fill="#cbd5e1"/>
+    <circle cx="242" cy="197" r="6" fill="#cbd5e1"/>
+    <circle cx="342" cy="197" r="6" fill="#cbd5e1"/>
+    <!-- Recessed brew cavity -->
+    <rect x="210" y="232" width="144" height="168" rx="12" fill="#e2e8f0" opacity="0.75"/>
+    <!-- Group head & portafilter -->
+    <rect x="242" y="226" width="80" height="26" rx="6" fill="url(#steel)"/>
+    <rect x="258" y="250" width="48" height="12" rx="4" fill="#334155"/>
+    <rect x="278" y="258" width="8" height="14" rx="2" fill="#475569"/>
+    <path d="M312 240 L372 246 C378 247 380 258 372 260 L312 254 Z" fill="#1e293b"/>
+    <!-- Coffee cup inside -->
+    <path d="M248 338 L316 338 L308 398 C307 403 302 406 297 406 L267 406 C262 406 257 403 256 398 Z" fill="#ffffff" stroke="#d1dbe8" stroke-width="1.5"/>
+    <ellipse cx="282" cy="340" rx="34" ry="8" fill="#5c3a21"/>
+    <ellipse cx="282" cy="338" rx="30" ry="6" fill="#7c4f2d" opacity="0.7"/>
+    <path d="M315 352 C332 352 332 384 311 384" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+    <!-- Gentle steam -->
+    <path d="M270 326 C264 312 276 300 270 286" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.75"/>
+    <path d="M294 326 C300 310 288 298 295 284" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
+  </g>
+
+  <!-- Brushed Steel Electric Kettle (right) -->
+  <g filter="url(#shadow)">
+    <!-- Handle -->
+    <path d="M560 258 C612 258 616 374 562 378" fill="none" stroke="#1e293b" stroke-width="18" stroke-linecap="round"/>
+    <path d="M560 264 C606 264 608 368 562 372" fill="none" stroke="#334155" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+    <!-- Spout -->
+    <path d="M446 244 L412 256 C407 258 408 264 413 268 L442 290 Z" fill="url(#steel)"/>
+    <!-- Power base -->
+    <rect x="424" y="410" width="160" height="24" rx="10" fill="#1e293b"/>
+    <rect x="492" y="419" width="24" height="6" rx="3" fill="url(#accent)"/>
+    <!-- Kettle body -->
+    <path d="M452 240 L556 240 C570 240 578 264 578 296 L582 396 C582 406 574 412 564 412 L444 412 C434 412 426 406 426 396 L430 296 C430 264 438 240 452 240 Z" fill="url(#steel)"/>
+    <!-- Subtle specular highlight -->
+    <rect x="452" y="256" width="18" height="140" rx="9" fill="#ffffff" opacity="0.45"/>
+    <!-- Lid -->
+    <ellipse cx="504" cy="240" rx="54" ry="12" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.2"/>
+    <rect x="488" y="220" width="32" height="16" rx="6" fill="#1e293b"/>
+    <!-- Water level pill -->
+    <rect x="498" y="280" width="12" height="90" rx="6" fill="#e0f2fe" stroke="#94a3b8" stroke-width="1"/>
+    <rect x="500" y="318" width="8" height="50" rx="4" fill="#3b82f6" opacity="0.55"/>
+  </g>
+
+  <!-- Minimalist Ceramic Mug (foreground right) -->
+  <g filter="url(#shadow)">
+    <path d="M622 392 C644 392 644 426 620 426" fill="none" stroke="#f1f5f9" stroke-width="9" stroke-linecap="round"/>
+    <path d="M558 378 L624 378 L617 438 C616 445 610 450 603 450 L579 450 C572 450 566 445 565 438 Z" fill="url(#bodyLight)" stroke="#d5dfed" stroke-width="1.5"/>
+    <ellipse cx="591" cy="379" rx="33" ry="7" fill="#e2e8f0"/>
+    <ellipse cx="591" cy="379" rx="28" ry="5" fill="#94a3b8" opacity="0.3"/>
+  </g>
+</svg>
